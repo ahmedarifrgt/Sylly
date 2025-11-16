@@ -1,0 +1,35 @@
+name: sylly
+description: Sylly — manage syllabi, books, classes and learning tools in one place.
+publish_to: 'none'
+
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.5
+  provider: ^6.0.5
+  firebase_core: ^2.32.0
+  cloud_firestore: ^4.17.5
+  firebase_storage: ^11.6.5
+  file_picker: ^5.5.0
+  open_file: ^3.2.1
+  path_provider: ^2.0.0
+  js: ^0.6.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.10.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - lib/picture/my.jpg
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "android/app/src/main/res/mipmap-hdpi/my.png"
